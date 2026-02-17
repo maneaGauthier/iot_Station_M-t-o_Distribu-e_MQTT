@@ -1,0 +1,7 @@
+{
+    "broker_address": "10.33.14.239",
+    "port": 1883,
+    "topic": "device/LS",
+    "qos": 1,
+    "interval": 10
+}

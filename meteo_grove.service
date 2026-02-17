@@ -1,0 +1,14 @@
+[Unit]
+Description=Service Station Meteo GrovePi
+After=network.target
+
+[Service]
+ExecStart=/home/pi/projet_iot/venv/bin/python /home/pi/projet_iot/main.py
+WorkingDirectory=/home/pi/projet_iot
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target
